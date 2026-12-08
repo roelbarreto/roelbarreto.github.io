@@ -26,20 +26,20 @@
       background: #1e1e1e;
       color: #FFF;
       font-family: Consolas, "Operator Mono", 'Courier New', Courier, monospace;
-      height: 100%;
-      padding: 0;
+      min-height: 100dvh;
+      padding: 2vmin;
       margin: 0;
-      font-size: 1em;
+      font-size: clamp(12px, 2vmin, 28px);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      height: 100%;
+      overflow-x: hidden;
     }
     body > h1 {
-      font-size: 1.2rem;
+      font-size: clamp(1.1rem, 3.8vmin, 3rem);
       text-indent: 10px;
-      margin: 0 0 20px 0;
+      margin: 0 0 clamp(12px, 2.5vmin, 32px) 0;
       text-align: center;
       color: #8acb01;
     }
@@ -65,41 +65,45 @@
     }
     body > img {
       order: -1;
-      width: 100px;
+      width: clamp(80px, 22vmin, 260px);
+      height: clamp(80px, 22vmin, 260px);
       max-width: 90%;
       border-radius: 100%;
-      margin: 0 0 20px 0;
+      margin: 0 0 clamp(12px, 2.5vmin, 32px) 0;
       box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.2);
     }
     body > h2,
     body > h3  {
-      font-size: 1rem;
+      font-size: clamp(0.9rem, 2.5vmin, 1.8rem);
       text-indent: 10px;
-      margin: 0 0 10px 0;
+      margin: 0 0 clamp(8px, 1.5vmin, 20px) 0;
       text-align: center;
       color: gray;
     }
     body > h3 {
-      font-size: 0.8rem;
+      font-size: clamp(0.75rem, 2vmin, 1.4rem);
     }
     body > ul {
-      margin: 0 0 20px 0;
+      margin: 0 0 clamp(12px, 2.5vmin, 32px) 0;
       padding: 0;
       list-style: none;
       display: flex;
       flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
       align-items: center;
     }
     body > ul > li img {
-      width: 24px;
-      margin: 0 4px;
+      width: clamp(20px, 4.5vmin, 56px);
+      height: auto;
+      margin: 0 clamp(3px, 0.7vmin, 10px);
       border: none;
     }
     body > ul > li > a {
       text-decoration: none;
     }
     body > ul > li > a img {
-      width: 16px;
+      width: clamp(16px, 3.5vmin, 44px);
     }
     body > h2 {
       text-indent: 100%;
@@ -107,7 +111,7 @@
       white-space: nowrap;
     }
     ul:first-of-type {
-      margin-top: -20px;
+      margin-top: clamp(-28px, -2.5vmin, -12px);
     }
     ul:first-of-type li {
       -webkit-transform: scale(1);
